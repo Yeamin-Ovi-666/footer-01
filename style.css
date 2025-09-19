@@ -1,0 +1,46 @@
+*{
+    margin-left: 0;
+    margin-right: 0;
+}
+.all-div-pd{
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.mini-p{
+    display: flex;
+    justify-content: space-between;
+    background-color: #94D82D;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.f{
+    display: flex;
+    gap: 30px;
+    justify-content: space-around;
+}
+.btns{
+    /* display: flex; */
+}
+.b{
+    gap: 20px;
+    padding-bottom: 10px;
+}
+.btn-01{
+    align-items: center;
+    border-radius: 40px;
+    border: none;
+    border: 1.5px solid black;
+    text-align: center;
+}
+.btn-02{
+    padding-left:10px;
+    padding-right: 10px;
+    border-radius: 40px;
+    border: none;
+    border: 1.5px solid black;
+    text-align: center;
+    align-items: center;
+}
